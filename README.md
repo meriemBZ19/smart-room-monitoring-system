@@ -70,3 +70,7 @@ Run:
 ## Project Type
 
 Academic Group Project – Embedded Systems / C Programming
+
+Authors 
+MERIEM BOUDEBZA :  BSc Computer Science (AI), SEGi University / University of Hertfordshire
+MAHRUKH MAZAR 
